@@ -1,1 +1,1 @@
-# Aigame
+Compact CpE 508 presentation and eight-round multiplayer game. Deploy as Python web service: pip install -r requirements.txt; python server.py. Mascot images are embedded in HTML; no external image assets needed. Room state is in memory.
