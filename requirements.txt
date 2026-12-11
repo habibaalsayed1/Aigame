@@ -1,2 +1,0 @@
-qrcode[pil]>=8.0,<9
-opencv-python-headless>=4.10,<5
