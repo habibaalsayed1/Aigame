@@ -1,0 +1,1 @@
+AI Helper: Safe or Sus? — animated compact edition. Upload all seven files into the root of the existing Aigame repository. Render Python web service: pip install -r requirements.txt; python server.py. All ten GIFs embedded. 8 questions, 10 seconds each.
